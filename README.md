@@ -18,24 +18,17 @@ non-technical stakeholders can explore it too.
 - Sources merged by district name and official BPS administrative code
 
 ## Tools and Technique
-- **Python (pandas):** merging three official sources, cleaning, and standardizing (Z-score)
-- **Variance Inflation Factor (VIF):** checking multicollinearity among the four variables
-- **Hierarchical clustering (SciPy/scikit-learn):** comparing single, complete, average, and Ward linkage
-- **Silhouette Score, Davies-Bouldin, Calinski-Harabasz:** choosing the method and number of clusters
-- **Multiscale bootstrap (AU p-value):** checking cluster stability
+- **Python (pandas, statsmodels, scikit-learn, SciPy, seaborn):** data cleaning, multicollinearity check, standardization, hierarchical clustering (single, complete, average, Ward), cluster evaluation, and bootstrap stability testing.
 - **Streamlit & Folium:** building the interactive map dashboard
+- **Google Colab:** ran the analysis.
 
 ## Key Insights
-- **Average linkage with 5 clusters** gave the most appropriate structure (Silhouette = 0.4117), with support from other validity indices.
+- **Average linkage produced 5 priority clusters** that group the 485 districts/cities by poverty, food security, and school conditions.
 - **Cluster 1 (31 districts/cities) is top priority:** highest poverty rate and lowest food security.
-- **Cluster 2 (446 districts/cities)** holds most regions, close to the national average.
-- **Sukabumi and Bogor form single-member clusters** because their school counts and student numbers are far above the rest, so they are best treated as large-scale outliers for planning.
-- **Caveat:** average linkage produced one dominant cluster, and the two singleton clusters had the lowest stability (AU 61.2% and 58.7%).
-
-**Live dashboard:** https://clusteringmbg.streamlit.app/
-
-## My Role
-Group project. I worked mainly on data processing, the dashboard, and the essay. The work was entered in the Gammafest Essay Statistics Competition (2nd place) and later published: *JITK (Jurnal Ilmu Pengetahuan dan Teknologi Komputer)*, Vol. 12 No. 2, Nov 2026, DOI: 10.33480/jitk.v12i2.8578.
+- **Cluster 2 (446 districts/cities)** holds most regions, with values close to the national average, so these regions are neither the most vulnerable nor the best off.
+- **Bogor and Sukabumi form their own clusters** because they have far more schools and students than other districts. This matters for program planning because the number of meals, budget, and logistics needed there is much larger and cannot be planned like a typical district.
+- **The most stable clusters were Cluster 2 (AU 99.8%) and Cluster 4 (97.5%).**
+- The dashboard offers an interactive map, cluster filter, region search, and summary statistics. [Live dashboard](https://clusteringmbg.streamlit.app/)
 
 ## Presentation Slide
 ![Slides overview](slides/overview.png)
