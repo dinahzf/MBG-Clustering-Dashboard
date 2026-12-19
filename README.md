@@ -32,5 +32,5 @@ non-technical stakeholders can explore it too.
 ## Project Files
 - [Presentation slides (PDF)](slides/MBG-Distribution-Mapping-presentation.pdf)
 - [Published paper (PDF)](https://ejournal.nusamandiri.ac.id/index.php/jitk/article/view/8578)
-- [Clustering analysis (notebook)](notebooks/MBG-Analysis.ipynb)
+- [Code (Python notebooks)](notebooks/MBG-Analysis.ipynb)
 - [Live dashboard](https://clusteringmbg.streamlit.app/)
