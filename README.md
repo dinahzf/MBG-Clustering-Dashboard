@@ -29,7 +29,8 @@ non-technical stakeholders can explore it too.
 - **Bogor and Sukabumi form their own clusters** because they have far more schools and students than other districts. This matters for program planning because the number of meals, budget, and logistics needed there is much larger and cannot be planned like a typical district.
 - **The most stable clusters were Cluster 2 (AU 99.8%) and Cluster 4 (97.5%).**
 
-## Presentation Slide
-[Live dashboard](https://clusteringmbg.streamlit.app/)
-![Slides overview](slides/overview.png)
-[Full slides (PDF)](slides/presentation.pdf) · [Published paper (PDF)](report/paper.pdf)
+## Project Files
+- [Presentation slides (PDF)](slides/MBG-Distribution-Mapping-presentation.pdf)
+- [Published paper (PDF)](report/MBG-Distribution-Mapping-paper.pdf)
+- [Clustering analysis (notebook)](notebooks/MBG-Analysis.ipynb)
+- [Live dashboard](https://clusteringmbg.streamlit.app/)
